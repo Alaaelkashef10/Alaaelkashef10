@@ -1,6 +1,8 @@
-# 👋 Hi, I'm Alaa ElKashef
 
-### 💻 .NET Backend Developer | Computer Science Student
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:512BD4,100:00C6FF&height=280&section=header&text=Alaa%20ElKashef&fontSize=85&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=.NET%20Backend%20Developer&descSize=22&descAlignY=58&descColor=FFFFFF" width="100%" alt="Alaa ElKashef - .NET Backend Developer" />
+</div>
+
 
 I'm a Computer Science student focused on **backend development with C# and ASP.NET Core**. I enjoy building clean, maintainable RESTful APIs and learning how to design reliable backend systems.
 
