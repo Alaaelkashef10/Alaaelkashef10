@@ -42,6 +42,7 @@ I built and deployed CashFlow Calendar, a full-stack web app running live on Azu
 </p>
 <p align="center">
   <a href="https://github.com/Alaaelkashef10/fpl-mcp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Alaaelkashef10&theme=tokyonight&hide_border=true&repo=fpl-mcp" alt="FPL MCP" /></a>
+  <a href="https://github.com/mustafaaltayeb333/SakanyApp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mustafaaltayeb333&theme=tokyonight&hide_border=true&repo=SakanyApp" alt="Sakany" /></a>
 </p>
 <p align="center">
   <b>CashFlow Calendar is live:</b> <a href="https://cashflowweb4821.z1.web.core.windows.net/">cashflowweb4821.z1.web.core.windows.net</a>
