@@ -37,12 +37,12 @@ I built and deployed CashFlow Calendar, a full-stack web app running live on Azu
 
 🚀 Featured Projects
 <p align="center">
-  <a href="https://github.com/Alaaelkashef10/cashflow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Alaaelkashef10&theme=tokyonight&hide_border=true&repo=cashflow" alt="CashFlow Calendar" /></a>
-  <a href="https://github.com/Alaaelkashef10/EdTech-api"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Alaaelkashef10&theme=tokyonight&hide_border=true&repo=EdTech-api" alt="EdTech API" /></a>
+  <a href="https://github.com/Alaaelkashef10/cashflow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Alaaelkashef10&theme=tokyonight&hide_border=true&repo=cashflow&v=2" alt="CashFlow Calendar" /></a>
+  <a href="https://github.com/Alaaelkashef10/EdTech-api"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Alaaelkashef10&theme=tokyonight&hide_border=true&repo=EdTech-api&v=2" alt="EdTech API" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Alaaelkashef10/fpl-mcp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Alaaelkashef10&theme=tokyonight&hide_border=true&repo=fpl-mcp" alt="FPL MCP" /></a>
-  <a href="https://github.com/mustafaaltayeb333/SakanyApp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mustafaaltayeb333&theme=tokyonight&hide_border=true&repo=SakanyApp" alt="Sakany" /></a>
+  <a href="https://github.com/Alaaelkashef10/fpl-mcp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Alaaelkashef10&theme=tokyonight&hide_border=true&repo=fpl-mcp&v=2" alt="FPL MCP" /></a>
+  <a href="https://github.com/mustafaaltayeb333/SakanyApp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mustafaaltayeb333&theme=tokyonight&hide_border=true&repo=SakanyApp&v=2" alt="Sakany" /></a>
 </p>
 <p align="center">
   <b>CashFlow Calendar is live:</b> <a href="https://cashflowweb4821.z1.web.core.windows.net/">cashflowweb4821.z1.web.core.windows.net</a>
